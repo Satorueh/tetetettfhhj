@@ -1,0 +1,17 @@
+{
+  "name": "Shōkan — cartes de persos",
+  "short_name": "Shōkan",
+  "description": "Collectionne les persos d'anime et de manga : boosters, classeur, wiki et mini-jeux.",
+  "lang": "fr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#e8432b",
+  "theme_color": "#e8432b",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

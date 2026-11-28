@@ -1,0 +1,52 @@
+SHŌKAN — installation sur iPhone
+================================
+
+L'app doit être en ligne une première fois (sur une adresse https) pour
+s'installer sur l'iPhone. Ensuite, elle marche aussi sans connexion.
+GitHub Pages est gratuit et suffit.
+
+1. Mettre l'app en ligne (une seule fois, depuis le PC)
+   a. Crée un compte gratuit sur https://github.com
+   b. Bouton « New repository » : nom « shokan », coche « Public », puis « Create repository ».
+   c. Clique sur « uploading an existing file » et glisse TOUT le contenu
+      de ce dossier : index.html, sw.js, manifest.webmanifest et le dossier icons.
+      Puis « Commit changes ».
+   d. Onglet Settings > Pages > Source : « Deploy from a branch »,
+      Branch : « main », dossier « / (root) », puis Save.
+   e. Une ou deux minutes plus tard, l'adresse s'affiche :
+      https://TON-PSEUDO.github.io/shokan/
+
+2. L'installer sur l'iPhone
+   a. Ouvre cette adresse dans Safari.
+   b. Bouton Partager, puis « Sur l'écran d'accueil ».
+   c. Lance Shōkan depuis l'icône, connecté à Internet, et ouvre un ou
+      deux boosters : l'app se met en cache et remplit sa réserve de persos.
+
+3. Hors ligne
+   - Boosters, classeur, wiki déjà chargé et mini-jeux fonctionnent.
+   - Les boosters puisent dans la réserve de persos déjà téléchargés
+     (Réglages > « Remplir la réserve hors ligne » pour l'agrandir).
+   - Les images d'un perso jamais affiché en ligne apparaissent sous
+     forme d'initiales jusqu'à la prochaine connexion.
+
+4. Sauvegarde
+   La progression est stockée dans le téléphone. Réglages > « Copier le code »
+   de temps en temps, et colle-le dans Notes : ce code restaure tout.
+
+5. Mettre à jour l'app
+   Remplace index.html (ou un autre fichier) sur GitHub. L'iPhone récupère
+   la nouvelle version à la prochaine ouverture avec connexion. Ta
+   progression est conservée.
+
+Réglages du jeu (en haut du script dans index.html) :
+   PACKS     les 6 boosters : délai gratuit (iv), prix, rareté garantie
+             sur la 10e carte (last), version garantie sur la 9e (vg)
+   NCARDS    cartes par booster (10)
+   VARS      versions, de la plus courante à la plus rare :
+             Normale, Holo, Or, Prisme, Éclipse, Manga
+   PITY      boosters max. avant un Légendaire ou mieux (30)
+   TIERS     raretés des persos et taux
+
+Données : catalogue, images et fiches de la base publique AniList (anilist.co) ;
+illustrations des versions Holo, Or, Manga, Prisme et Éclipse tirées de la
+galerie MyAnimeList du perso (via api.jikan.moe). Usage perso, non commercial.
